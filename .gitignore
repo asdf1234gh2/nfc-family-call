@@ -1,0 +1,17 @@
+/build/
+/tmp/
+/backup/
+/output/
+/AGENTS.md
+/tests/实机验证-*.md
+/.gradle/
+/.idea/
+/local.properties
+*.jks
+*.keystore
+*.p12
+*.apk.idsig
+*.iml
+*.class
+*.pyc
+__pycache__/

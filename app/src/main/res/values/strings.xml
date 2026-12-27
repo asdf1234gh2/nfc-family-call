@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">碰卡找家人</string>
+    <string name="service_name">碰卡找家人 · 视频辅助</string>
+    <string name="service_description">帮助手部活动受限者碰卡联系家人。碰卡或主动演练时检查系统 WLAN 开关，按需查找桌面同名快捷方式或在微信搜索框填入备注，在本机内存中识别微信窗口，核对联系人并选择视频通话。不会截取桌面。应用不联网，不保存截图和聊天内容，不操作支付。可随时在此关闭。</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#006D59</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F4F7F5</item>
+    </style>
+</resources>
